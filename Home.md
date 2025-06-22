@@ -1,5 +1,11 @@
 Welcome to the XMLDOC wiki!
 
+## Dictionary XML
+
+
+## Application XML
+
+
 
 ##
 ###
