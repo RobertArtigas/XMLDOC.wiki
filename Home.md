@@ -2,13 +2,12 @@ Welcome to the XMLDOC wiki!
 
 ## Dictionary XML
 
-![A](https://github.com/RobertArtigas/DumpLoad/blob/master/imageswiki/DL_MAIN_001.png)
+![A](https://github.com/RobertArtigas/XMLDOC/blob/main/ImagesWiki/XMLDOC_DCT_01.png)
 
 
 ## Application XML
 
-![A](https://github.com/RobertArtigas/DumpLoad/blob/master/imageswiki/DL_MAIN_001.png)
-
+![A](https://github.com/RobertArtigas/XMLDOC/blob/main/ImagesWiki/XMLDOC_APP_01.png)
 
 ##
 ###
